@@ -1,0 +1,11 @@
+Flask
+Flask-PyMongo
+Flask-Mail
+PyJWT
+Flask-CORS
+Flask-SocketIO
+python-dotenv
+simple-websocket
+requests
+gunicorn
+dnspython
